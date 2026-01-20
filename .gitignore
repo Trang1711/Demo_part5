@@ -1,0 +1,14 @@
+# Unity thường dùng
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild*/
+[Ll]ogs/
+
+# Không track video demo
+Video/*.mp4
+*.mp4
+
+# Hệ điều hành
+.DS_Store
+Thumbs.db
